@@ -66,3 +66,11 @@ Build useful products. Listen before building. Document decisions. Test before s
 ---
 
 Based in India · Building for a global audience.
+
+
+## Founder portfolio & freelance projects
+
+- **[Live founder portfolio](https://sundarammishra007.github.io/)** — animated website hosted on GitHub Pages.
+- [Portfolio source code](https://github.com/sundarammishra007/sundarammishra007.github.io) — HTML, CSS and JavaScript.
+- [Punjabi Chaap Corner](https://punjabichaapcorner.com/) — freelance food and hospitality website.
+- [Top Medicare](https://topmedicare.com/) — freelance healthcare website.
