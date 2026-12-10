@@ -1,37 +1,39 @@
 # Sundaram Mishra
 
-**Founder, COLEDGE PRIVATE LIMITED | Product & Software Engineering**
+**Founder & CEO, COLEDGE PRIVATE LIMITED | Product Builder | AI Application Development**
 
-Building practical technology that connects education, careers and professional communities.
+I build technology at the intersection of education, career opportunity and professional networks. My focus connects business analysis, software delivery and founder operations.
 
-[COLEDGE](https://coledge.co) · [LinkedIn](https://www.linkedin.com/in/sundarammishra007/) · [Engineering organization](https://github.com/COLEDGE-PRIVATE-LIMITED)
+[COLEDGE](https://coledge.co) · [LinkedIn](https://www.linkedin.com/in/sundaram-mishra007/) · [Engineering organization](https://github.com/COLEDGE-PRIVATE-LIMITED)
 
-## What I am building
+## Flagship product
 
 **COLEDGE — Find Your Edge.** An institutional and professional network focused on opportunity discovery, academic collaboration and professional identity.
 
-## Technology & engineering focus
+## Engineering and product focus
 
-| Area | Technologies |
+| Area | Focus |
 |---|---|
 | Applications | Flutter, Dart, TypeScript |
-| Backend | Node.js, Express, REST APIs |
-| Data | PostgreSQL, Neon, Firestore |
-| Cloud & identity | Firebase, Render, Cloudflare |
-| Delivery | GitHub, CI/CD, automated testing |
+| Backend and data | Node.js, Express, REST APIs, PostgreSQL |
+| Cloud and delivery | Firebase, Neon, Render, Cloudflare, GitHub CI/CD |
+| Product | Requirements, user journeys, stakeholder communication |
+| Current learning | Agile and Scrum business analysis, Python and applied AI |
 
-## Current priorities
+## Selected work
 
-- Reliable, secure and accessible product experiences
-- API design, database integrity and authentication
-- Product discovery, institutional onboarding and measurable outcomes
-- Continuous learning in cloud architecture and applied AI
-
-## Selected public projects
-
-- [CollegeGate](https://github.com/sundarammishra007/collegegate.in) — college information
+- [Coledge organization](https://github.com/COLEDGE-PRIVATE-LIMITED) — flagship company and product
+- [WriteUPSC](https://github.com/sundarammishra007/WriteUPSC) — AI-enabled answer writing concept
+- [CollegeGate](https://github.com/sundarammishra007/collegegate.in) — college information exploration
 - [Code Runner](https://github.com/sundarammishra007/code-runner) — development tooling exploration
-- [CareerPath AI](https://github.com/sundarammishra007/caeeerpath-AI) — career exploration
+
+## My journey
+
+MCA studies, civil-services preparation, education counselling and business development shaped my interest in solving fragmented access to opportunities. I founded COLEDGE in 2026. I am currently undertaking Agile and Scrum business analysis training and developing practical AI application engineering skills.
+
+## Engineering values
+
+Build useful products. Validate assumptions. Document decisions. Test releases. Protect user data. Keep learning.
 
 ---
 
