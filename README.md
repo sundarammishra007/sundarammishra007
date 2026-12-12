@@ -64,7 +64,7 @@ More learning records and experience details are available on [LinkedIn](https:/
 
 ## Selected work
 
-- [Coledge engineering organization](https://github.com/COLEDGE-PRIVATE-LIMITED) — flagship product; production source is private.
+- [Coledge](https://coledge.co) — flagship product. [Engineering organization](https://github.com/COLEDGE-PRIVATE-LIMITED) (production source is private).
 - [WriteUPSC](https://github.com/sundarammishra007/WriteUPSC) — answer-writing product exploration.
 - [CollegeGate](https://github.com/sundarammishra007/collegegate.in) — college information exploration. [Live portal](https://collegegate.in).
 - [Code Runner](https://github.com/sundarammishra007/code-runner) — developer tooling exploration.
@@ -95,7 +95,7 @@ Based in India · Building for a global audience.
 
 ## Product concepts in R&D
 
-Schollege · Hotel Management System · The News One · Social Handle · Gomin · Best Doctor.
+Schollege · Hotel Management System · The News One · Social Handle · [Gomin](https://gomin-836630735751.asia-east1.run.app/) · Best Doctor.
 
 ## Personal philosophy
 
